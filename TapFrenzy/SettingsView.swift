@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-
+//macbooks need to be banned
 struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @AppStorage("roundLength") private var roundLength = 60
